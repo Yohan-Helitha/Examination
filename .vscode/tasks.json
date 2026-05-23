@@ -1,0 +1,96 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Tomcat: Init Base (workspace, port 8082)",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\init-tomcat-base.ps1",
+        "-TomcatHome",
+        "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0\\bin",
+        "-BaseDir",
+        "${workspaceFolder}\\.tomcat-base",
+        "-HttpPort",
+        "8082",
+        "-ShutdownPort",
+        "8006",
+        "-AjpPort",
+        "8010"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: Deploy (Online-Examination)",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\deploy-to-tomcat.ps1",
+        "-TomcatHome",
+        "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0\\bin",
+        "-BaseDir",
+        "${workspaceFolder}\\.tomcat-base",
+        "-ContextRoot",
+        "Online-Examination"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: Start (catalina run)",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\start-tomcat.ps1",
+        "-TomcatHome",
+        "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0\\bin",
+        "-JavaHome",
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.482.8-hotspot",
+        "-BaseDir",
+        "${workspaceFolder}\\.tomcat-base"
+      ],
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: Stop",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\stop-tomcat.ps1",
+        "-TomcatHome",
+        "C:\\Program Files\\Apache Software Foundation\\Tomcat 9.0\\bin",
+        "-JavaHome",
+        "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.482.8-hotspot",
+        "-BaseDir",
+        "${workspaceFolder}\\.tomcat-base"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Tomcat: Deploy + Start",
+      "dependsOn": [
+        "Tomcat: Init Base (workspace, port 8081)",
+        "Tomcat: Deploy (Online-Examination)",
+        "Tomcat: Start (catalina run)"
+      ],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    }
+  ]
+}

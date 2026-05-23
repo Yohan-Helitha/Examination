@@ -1,0 +1,74 @@
+@charset "UTF-8";
+
+body {
+  margin: 0;
+  padding-bottom: 80px;
+  background: aliceblue;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.bottom-navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(44, 56, 72, 0.9);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  border-top: 1px solid #fcc277;
+  z-index: 1000;
+}
+
+/* Center Icons */
+.nav-icon-container {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  flex: 1;
+  align-items: center;
+}
+
+/* Existing styles remain unchanged above this */
+
+.nav-icon {
+  color: white;
+  font-size: 22px;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.home-icon {
+  font-size: 28px;
+}
+
+.nav-icon:hover {
+  color: #fcc277;
+  transform: translateY(-4px);
+}
+
+.nav-icon.active {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  border-top: 3px solid #fcc277;
+  border-radius: 16px 16px 8px 8px;
+  color: #fcc277 !important;
+}
+
+.logout-icon {
+  font-size: 22px;
+  margin-left: 20px;
+}
+
+.logout-icon:hover {
+  color: #ff6b6b;
+  transform: rotate(15deg);
+}

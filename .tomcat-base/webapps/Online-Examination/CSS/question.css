@@ -1,0 +1,64 @@
+@charset "UTF-8";
+
+body {
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3848;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(44, 56, 72, 0.2);
+  }
+  
+  .title {
+    text-align: center;
+    color: #2c3848;
+    margin-bottom: 30px;
+  }
+  
+  .question {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fcc277;
+    border-radius: 8px;
+  }
+  
+  .option {
+    margin-top: 15px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .nav-buttons button {
+    background-color: #2c3848;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .nav-buttons button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  

@@ -1,0 +1,118 @@
+@charset "UTF-8";
+
+/* Container */
+.q_form-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.q_form-container h1 {
+    color: #2C3848;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Group Wrapper */
+.q_form-group {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.q_form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2C3848;
+}
+
+/* Text Inputs */
+.q_form-group input[type="text"],
+.q_form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.q_form-group input[type="text"]:focus,
+.q_form-group textarea:focus {
+    border-color: #fcc277;
+    outline: none;
+}
+
+/* Textarea Specific */
+.q_form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Answer Options Row */
+.answer-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    background-color: #f4f6f8;
+    padding: 10px 12px;
+    border-radius: 6px;
+    gap: 12px;
+}
+
+/* Radio Button */
+.answer-option input[type="radio"] {
+    accent-color: #fcc277;
+    transform: scale(1.2);
+}
+
+/* Option Label */
+.answer-option label {
+    margin: 0;
+    font-weight: bold;
+    min-width: 60px;
+    color: #2C3848;
+}
+
+/* Option Text Input */
+.answer-option input[type="text"] {
+    flex-grow: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* Correct Answer Label */
+.correct-label {
+    margin-left: 8px;
+    font-size: 14px;
+    color: #2C3848;
+    font-weight: bold;
+}
+
+/* Submit Button */
+.q_submit-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #fcc277;
+    color: #2C3848;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 25px;
+}
+
+.q_submit-btn:hover {
+    background-color: #e0a949;
+}

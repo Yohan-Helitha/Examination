@@ -1,0 +1,108 @@
+@charset "UTF-8";
+
+* {
+	 margin: 0;
+	 padding: 0;
+	 box-sizing: border-box;
+	 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+     position: relative;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     margin: 0;
+     background-image: url('../pexels-julia-m-cameron-4144923.jpg');
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     overflow: hidden;
+}
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.1); /* adjust darkness here */
+    z-index: 0;
+}
+
+
+.login-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.25); /* light glass feel */
+	backdrop-filter: blur(10px); /* glass blur */
+	-webkit-backdrop-filter: blur(10px); /* Safari support */
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 360px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+
+.login-container h2 {
+      color: #2c3848;
+      margin-bottom: 30px;
+}
+
+.input-field {
+	 background-color: #3a4759;
+	 color: white;
+	 border: none;
+	 border-radius: 25px;
+	 padding: 12px 20px;
+	 width: 100%;
+	 margin-bottom: 20px;
+	 font-size: 16px;
+	 transition: background-color 0.3s ease;
+}
+
+.input-field:focus {
+	  background-color: #3d4d5f;
+	  outline: none;
+}
+
+.login-btn {
+	  background-color: #fcc277;
+	  color: #2c3848;
+	  border: none;
+	  border-radius: 25px;
+	  padding: 12px 20px;
+	  width: 100%;
+	  font-weight: bold;
+	  cursor: pointer;
+	  font-size: 16px;
+	  transition: background-color 0.3s ease;
+}
+
+.input-field::placeholder {
+	color: white;
+    opacity: 1;     
+}
+
+
+.login-btn:hover {
+	background-color: #fbb14a;
+}
+
+.bottom-text {
+	margin-top: 25px;
+	color: #2c3848;
+}
+
+.bottom-text a {
+	color: #fcc277;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.bottom-text a:hover {
+	text-decoration: underline;
+}

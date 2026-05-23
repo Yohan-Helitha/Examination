@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.view h2 {
+    color: #2c3848;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #fcc277;
+    padding-bottom: 10px;
+    font-size: 29px;
+}
+
+.teacher {
+	background-color: #2c3848;
+    color: #fcc277;
+    padding: 18px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+    transition: transform 0.3s;
+    line-height: 1.2;
+}
+
+.teacher label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.teacher label::before {
+    content: "• ";
+    color: #fcc277;
+    font-weight: bold;
+}
+
+.teacher:hover {
+    transform: translateY(-5px);
+}
